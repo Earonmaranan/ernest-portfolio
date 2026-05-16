@@ -136,7 +136,7 @@ export default function Portfolio() {
                 </a>
 
                 <a
-                  href="https://www.linkedin.com/in/ernest-aaron-maranan-ab65973b3"
+                  href="https://www.linkedin.com/in/ernest-dev"
                   target="_blank"
                   className="px-6 py-3 rounded-2xl border border-white/20 hover:bg-white hover:text-black transition"
                 >
